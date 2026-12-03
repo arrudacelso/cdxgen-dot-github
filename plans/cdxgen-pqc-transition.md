@@ -2,7 +2,7 @@
 
 | | |
 | --- | --- |
-| Epic | {{EPIC}} |
+| Epic | https://github.com/cdxgen/cdxgen/issues/4973 |
 | Owner | @prabhu |
 | AI use | Auto |
 | Corpus | [cdxgen-pqc-transition.corpus.json](cdxgen-pqc-transition.corpus.json), added by D15 |
